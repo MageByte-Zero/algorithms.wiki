@@ -1,4 +1,4 @@
-* [Getting Started with Kingfisher](https://github.com/UniqueDong/algorithms/wiki)
+* [Getting Started with algorithms](https://github.com/UniqueDong/algorithms/wiki)
 
 ## 入门篇
 
