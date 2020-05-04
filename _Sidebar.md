@@ -1,20 +1,20 @@
-## Getting Started
+* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [API Reference](http://onevcat.github.io/Kingfisher/)
 
-![码哥字节](https://magebyte.oss-cn-shenzhen.aliyuncs.com/wechat/Snip20200314_5.png)
+## Migration Guide
 
-系统学习数据结构与算法，欢迎大家关注我的微信公众号 「码哥字节」，分为四个篇章。
-**入门篇**
+* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-时间、空间复杂度分析是数据结构和算法中非常重要的知识点，贯穿整个专栏的学习过程。但同时也是比较难掌握的。
+## Communication
 
-**基础篇**
+* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
+* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
+* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
-这部分是专栏中篇幅最大的内容，也是我们学习的重点，计划共有 26 节内容，涵盖了最基础、最常用的数据结构和算法。针对每种数据结构和算法，我都会结合具体的软件开发实例，由浅入深进行讲解
+## Information
 
- **高级篇**
-
-这部分我会讲一些不是那么常用的数据结构和算法。虽然不常用，但是这些内容你也需要知道。设置这一部分的目的，是为了开拓视野。
-
-**实战篇**
-
-我会拿一些开源项目、框架或者系统设计问题，剖析它们背后的数据结构和算法，让你有一个更加直观的感受。
+* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
